@@ -8,6 +8,7 @@ import { products as staticProducts, IMAGES, Product } from "@/lib/data";
 import { productService } from "@/lib/productService";
 import { LiveNotification } from "@/components/LiveNotification";
 import { BundleBuilder } from "@/components/BundleBuilder";
+import { PremiumGiftBox } from "@/components/PremiumGiftBox";
 import { Navbar } from "@/components/Navbar";
 import Link from "next/link";
 
@@ -187,6 +188,9 @@ export default function Home() {
 
       {/* Build Your Own Bundle */}
       <BundleBuilder />
+
+      {/* Premium Gift Box Bundle */}
+      <PremiumGiftBox />
 
       {/* Plant Care Tips */}
       <section id="care" className="px-6 py-12 md:py-20">

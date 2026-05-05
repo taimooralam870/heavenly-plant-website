@@ -24,14 +24,13 @@ export function Navbar() {
     }
     setIsMobileMenuOpen(false);
   };
-
   const searchResults = searchQuery
     ? products.filter(p => p.name.toLowerCase().includes(searchQuery.toLowerCase()) || p.features.some(f => f.toLowerCase().includes(searchQuery.toLowerCase())))
     : [];
 
   return (
     <>
-      <header className="fixed top-0 inset-x-0 z-[100] px-6 py-4">
+      <header className="fixed top-0 inset-x-0 z-[40] px-6 py-4">
         <nav className="glass-strong mx-auto flex max-w-7xl items-center justify-between rounded-full px-6 py-3 shadow-[var(--shadow-card)] border border-primary/20 backdrop-blur-xl bg-background/60">
           <button
             aria-label="Menu"
